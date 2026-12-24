@@ -13,7 +13,7 @@ a{color:inherit}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}.top{backg
 .eyebrow{display:inline-block;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);padding:7px 12px;border-radius:999px;font-weight:800;font-size:.82rem;letter-spacing:.04em;text-transform:uppercase}
 h1{font-size:clamp(2.35rem,6vw,4.7rem);line-height:.98;margin:20px 0;letter-spacing:-.045em}h1 span{color:#7ff0dd}.lead{font-size:clamp(1.05rem,2vw,1.3rem);color:#e3f6f2;max-width:680px}
 .cta{display:inline-flex;justify-content:center;align-items:center;background:var(--amber);color:#172b30;text-decoration:none;font-weight:900;padding:16px 24px;border-radius:14px;box-shadow:0 12px 28px rgba(0,0,0,.2);margin-top:24px}.cta:hover{filter:brightness(1.04)}.micro{font-size:.92rem;color:#cdeeea;margin-top:12px}
-.book{background:white;color:var(--ink);border-radius:24px;padding:30px;box-shadow:0 28px 70px rgba(0,0,0,.28);transform:rotate(2deg)}.book small{font-weight:900;letter-spacing:.12em;color:var(--teal2)}.book h2{font-size:2.35rem;line-height:1.02;margin:12px 0}.book p{color:var(--muted)}.checks{list-style:none;padding:0;margin:22px 0}.checks li{padding:9px 0;border-top:1px solid var(--line)}.checks li:before{content:"✓";color:var(--aqua);font-weight:900;margin-right:10px}.price{font-size:2rem;font-weight:950;color:var(--teal)}
+.book{background:white;color:var(--ink);border-radius:24px;padding:30px;box-shadow:0 28px 70px rgba(0,0,0,.28);transform:rotate(2deg)}.book small{font-weight:900;letter-spacing:.12em;color:var(--teal2)}.book h2{font-size:2.35rem;line-height:1.02;margin:12px 0}.book p{color:var(--muted)}.checks{list-style:none;padding:0;margin:22px 0}.checks li{padding:9px 0;border-top:1px solid var(--line)}.checks li:before{content:"✓";color:var(--aqua);font-weight:900;margin-right:10px}.bonus-title{font-weight:950;color:var(--teal);margin:22px 0 4px}.bonus-list{list-style:none;padding:0;margin:0 0 20px}.bonus-list li{padding:8px 0;border-top:1px solid var(--line);font-size:.98rem}.bonus-list li:before{content:"🎁";margin-right:9px}.price{font-size:2rem;font-weight:950;color:var(--teal)}
 section{padding:68px 0}.section-head{max-width:760px;margin-bottom:30px}.section-head h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.05;letter-spacing:-.035em;margin:0 0 14px}.section-head p{color:var(--muted);font-size:1.08rem}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:20px;padding:26px}.card h3{margin-top:0}.card ul{padding-left:20px;color:var(--muted)}
 .days{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.day{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;gap:16px}.num{flex:0 0 48px;height:48px;border-radius:14px;background:var(--mint);color:var(--teal2);display:grid;place-items:center;font-weight:950}.day h3{margin:2px 0 5px}.day p{margin:0;color:var(--muted)}
@@ -22,7 +22,7 @@ section{padding:68px 0}.section-head{max-width:760px;margin-bottom:30px}.section
 details{background:white;border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:12px 0}summary{font-weight:850;cursor:pointer}details p{color:var(--muted)}
 .notice{background:#fff8df;border:1px solid #f2d98c;border-radius:18px;padding:22px}.footer{background:#05262d;color:#b9d8d3;padding:34px 0 92px;font-size:.92rem}
 .sticky{display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:10;background:var(--amber);color:#172b30;text-align:center;text-decoration:none;font-weight:950;padding:15px;border-radius:14px;box-shadow:0 12px 30px rgba(0,0,0,.25)}
-@media(max-width:820px){.hero{padding:38px 0 48px}.hero-grid,.offer-box{grid-template-columns:1fr}.book{transform:none}.grid,.days,.tools{grid-template-columns:1fr}section{padding:48px 0}.sticky{display:block}.cta{width:100%}}
+@media(max-width:820px){body{padding-bottom:82px}.hero{padding:38px 0 48px}.hero-grid,.offer-box{grid-template-columns:1fr}.book{transform:none}.grid,.days,.tools{grid-template-columns:1fr}section{padding:48px 0}.sticky{display:block}.cta{width:100%}}
 </style>
 </head>
 <body>
@@ -39,7 +39,15 @@ details{background:white;border:1px solid var(--line);border-radius:16px;padding
 <small>GUIA DIGITAL</small>
 <h2>Primeira Vaga em 10 Dias</h2>
 <p>O passo a passo do técnico de enfermagem recém-formado, do currículo à primeira entrevista.</p>
-<ul class="checks"><li>10 dias, uma missão por dia</li><li>5 bônus incluídos</li><li>Kit editável + roteiro de entrevista</li></ul>
+<ul class="checks"><li>10 dias, uma missão por dia</li><li>Do currículo à primeira entrevista</li></ul>
+<p class="bonus-title">+ 5 bônus incluídos</p>
+<ul class="bonus-list">
+<li><strong>Bônus 1:</strong> Kit Editável Primeira Vaga</li>
+<li><strong>Bônus 2:</strong> Checklist Documentos e COREN</li>
+<li><strong>Bônus 3:</strong> Banco de Respostas da Entrevista</li>
+<li><strong>Bônus 4:</strong> Controle de Candidaturas</li>
+<li><strong>Bônus 5:</strong> Checklist Diário + Rotina Semanal</li>
+</ul>
 <div class="price">R$ 19,90</div>
 </aside>
 </div></header>
